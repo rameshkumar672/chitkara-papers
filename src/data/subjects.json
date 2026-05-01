@@ -1,0 +1,81 @@
+{
+  "semester-1": {
+    "title": "Semester 1",
+    "subjects": [
+      "Calculus and Statistical Analysis",
+      "Introduction to Web Technologies",
+      "Problem Solving Skill Using Python",
+      "Modern and Computational Physics"
+    ]
+  },
+  "semester-2": {
+    "title": "Semester 2",
+    "subjects": [
+      "Differential Equations and Transformation",
+      "Introduction to Linux",
+      "Operating System",
+      "Computer Programming in C",
+      "Digital System and Microcontroller Applications"
+    ]
+  },
+  "semester-3": {
+    "title": "Semester 3",
+    "subjects": [
+      "Discrete Structures",
+      "Object Oriented Programming Using C++",
+      "Front End Engineering (JavaScript)",
+      "Database Management System",
+      "Computer Network"
+    ]
+  },
+  "semester-4": {
+    "title": "Semester 4",
+    "subjects": [
+      "Computer System Architecture (CSA)",
+      "Object Oriented Software Engineering (OOSE)",
+      "Java Programming",
+      "Machine Learning (ML)",
+      "React"
+    ]
+  },
+  "semester-5": {
+    "title": "Semester 5",
+    "subjects": [
+      "Subject 1",
+      "Subject 2",
+      "Subject 3",
+      "Subject 4",
+      "Subject 5"
+    ]
+  },
+  "semester-6": {
+    "title": "Semester 6",
+    "subjects": [
+      "Subject 1",
+      "Subject 2",
+      "Subject 3",
+      "Subject 4",
+      "Subject 5"
+    ]
+  },
+  "semester-7": {
+    "title": "Semester 7",
+    "subjects": [
+      "Subject 1",
+      "Subject 2",
+      "Subject 3",
+      "Subject 4",
+      "Subject 5"
+    ]
+  },
+  "semester-8": {
+    "title": "Semester 8",
+    "subjects": [
+      "Subject 1",
+      "Subject 2",
+      "Subject 3",
+      "Subject 4",
+      "Subject 5"
+    ]
+  }
+}
